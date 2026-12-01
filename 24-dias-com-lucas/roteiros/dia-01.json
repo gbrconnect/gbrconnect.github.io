@@ -1,0 +1,54 @@
+{
+  "dia": 1,
+  "capitulo": "Lucas 1",
+  "titulo": "O sim que mudou a história",
+  "tts": true,
+  "voz": "pt-BR-AntonioNeural",
+  "velocidade": "+8%",
+  "audio": null,
+  "blocos": [
+    {
+      "tipo": "gancho",
+      "tema": "ANÚNCIO",
+      "texto": "Um anjo apareceu para um sacerdote e ele ficou mudo. E isso foi só o começo."
+    },
+    {
+      "tipo": "contexto",
+      "tema": "LUCAS",
+      "texto": "Hoje começamos 24 dias com o Evangelho de Lucas, um capítulo por dia até o Natal. Lucas era médico e escreveu para que a gente tivesse certeza do que aprendeu sobre Jesus."
+    },
+    {
+      "tipo": "capitulo",
+      "tema": "GABRIEL",
+      "texto": "No capítulo 1, o anjo Gabriel anuncia a Zacarias que ele e Isabel, já idosos, terão um filho: João Batista. Zacarias duvida e fica mudo até o menino nascer. Seis meses depois, o mesmo anjo vai até Nazaré, a uma jovem chamada Maria, e anuncia que ela será a mãe do Filho de Deus. Maria pergunta como, ouve a resposta e diz sim."
+    },
+    {
+      "tipo": "versiculo",
+      "tema": "FIAT",
+      "texto": "Eis aqui a serva do Senhor. Faça-se em mim segundo a tua palavra.",
+      "referencia": "Lc 1,38",
+      "traducao": "Bíblia Ave Maria"
+    },
+    {
+      "tipo": "significado",
+      "tema": "MAGNIFICAT",
+      "texto": "Repare na diferença: Zacarias pediu provas, Maria fez uma pergunta e confiou. Logo depois ela visita Isabel, e o bebê pula de alegria no ventre. Maria canta o Magnificat, louvando um Deus que olha para os pequenos."
+    },
+    {
+      "tipo": "aplicacao",
+      "tema": "CONFIANÇA",
+      "texto": "Deus continua batendo à porta com convites que a gente não entende por completo. A pergunta não é se você entende tudo, é se você confia."
+    },
+    {
+      "tipo": "fechamento",
+      "tema": "SIM",
+      "texto": "Qual sim Deus está te pedindo neste Advento? Responde aqui nos comentários. Amanhã: Lucas 2, o nascimento de Jesus.",
+      "pergunta_tela": "Qual sim Deus está te pedindo?",
+      "amanha": "Lucas 2"
+    }
+  ],
+  "post": {
+    "legenda": "Dia 1/24 🕯️ Começamos a ler o Evangelho de Lucas inteiro até o Natal, um capítulo por dia. Hoje: Lucas 1, o sim de Maria. Salva e lê junto comigo!",
+    "hashtags": ["#evangelho", "#evangelhodehoje", "#lucas", "#advento", "#catolico", "#igrejacatolica", "#natal", "#biblia", "#fe", "#24diascomlucas"]
+  }
+}
